@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My New Website</title>
+  <meta name="description" content="A clean, responsive starter website with dark mode." />
+  <meta name="theme-color" content="#2563eb" />
+  <meta property="og:title" content="My New Website" />
+  <meta property="og:description" content="A clean, responsive starter website with dark mode." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Homepage">
+        <img src="assets/img/favicon.svg" alt="" />
+        <span>My New Website</span>
+      </a>
+      <nav class="nav-links" id="primary-navigation" data-open="false" aria-label="Primary">
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 3a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1Zm0 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12Zm8-7a1 1 0 0 1 1 1h1a1 1 0 1 1 0 2h-1a1 1 0 1 1-2 0 1 1 0 0 1 1-1Zm-8 8a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1Zm-9-8a1 1 0 0 1 1-1H5a1 1 0 1 1 0 2H4a1 1 0 0 1-1-1Zm13.364-6.364a1 1 0 0 1 1.414 0l.707.707a1 1 0 1 1-1.414 1.414l-.707-.707a1 1 0 0 1 0-1.414ZM5.515 5.515a1 1 0 0 1 1.414 0l.707.707A1 1 0 1 1 6.222 7.64l-.707-.707a1 1 0 0 1 0-1.414Zm10.606 10.606a1 1 0 0 1 1.414 0l.707.707a1 1 0 1 1-1.414 1.414l-.707-.707a1 1 0 0 1 0-1.414Zm-10.606 0a1 1 0 0 1 1.414 0l.707.707A1 1 0 1 1 6.222 18.94l-.707-.707a1 1 0 0 1 0-1.414Z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Toggle menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <h1>Build something great.</h1>
+      <p>Modern, responsive starter with dark mode, ready to customize.</p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="about.html">Learn more</a>
+        <a class="btn" href="contact.html">Contact us</a>
+      </div>
+    </section>
+    <section class="cards grid" aria-label="Highlights">
+      <article class="card">
+        <h3>Fast</h3>
+        <p>Lightweight static site with clean CSS.</p>
+      </article>
+      <article class="card">
+        <h3>Responsive</h3>
+        <p>Looks great on phones, tablets, and desktops.</p>
+      </article>
+      <article class="card">
+        <h3>Accessible</h3>
+        <p>Semantic HTML with keyboard-friendly controls.</p>
+      </article>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> My New Website</div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
